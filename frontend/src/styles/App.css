@@ -1,0 +1,78 @@
+/* Basic container for the app */
+.app-root {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Headings */
+h1 {
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.subtitle,
+.section-title {
+  color: #555;
+  margin-bottom: 14px;
+}
+
+/* Simple spacing for nav buttons */
+.main-nav button,
+.sub-nav button,
+.back-button {
+  margin: 6px;
+}
+
+/* Each page section */
+.page-content {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #ccc;
+}
+
+/* Form container */
+.employee-form {
+  max-width: 380px;
+  margin: 0 auto 20px;
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.employee-form h3 {
+  margin-bottom: 8px;
+}
+
+.form-row {
+  margin-bottom: 10px;
+}
+
+/* Inputs fill width for cleaner alignment */
+.employee-form input,
+.employee-form select,
+.employee-form textarea {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+/* Employee + review lists */
+.employee-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 12px;
+}
+
+.employee-list-item {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  max-width: 520px;
+  margin: 0 auto;
+}
